@@ -1,0 +1,28 @@
+# Cairn
+
+> Cairn is an iPhone app for place notes: a note attached to a place, which surfaces itself when you arrive. Made in London by an independent developer.
+
+Cairn is for anyone who remembers things in the wrong place: the shopping list that should appear at the supermarket, the question to ask at the office, the ladder to take back to Mum's. You leave a note at a place, and Cairn reminds you when you get there, when you leave, or when you are nearby.
+
+## What it does
+
+- A note at a place: pick it from Apple Maps or drop a pin, set a radius (150 m by default), and choose when it surfaces.
+- One stone for every thing to do: start a line with "-" and it becomes a stone you can tick off. When every stone is hollow, the note stays quiet.
+- Leave one for a friend: share cairns by link. With Cairn+, you can also let someone you choose see when you are at those places.
+- Photos, Siri ("Add to a Cairn"), and a share extension for adding from other apps.
+
+## Privacy
+
+- Cairn has no account and no server. Your location stays on your iPhone; it is used to notice arrivals and for nothing else.
+- Your cairns sync through your own iCloud if you turn that on.
+- Full policy: https://cairnpath.dev/privacy.html
+
+## Price
+
+Free to download. Cairn+ (letting someone see when you are at a place) is £1.99 a month or £14.99 a year, with a one-month free trial.
+
+## Links
+
+- App Store: https://apps.apple.com/gb/app/id6809207745
+- Support and how to read a cairn: https://cairnpath.dev/
+- Privacy: https://cairnpath.dev/privacy.html
