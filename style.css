@@ -50,6 +50,7 @@ footer {
   font: 400 14px/1.6 ui-sans-serif, -apple-system, system-ui, sans-serif;
   color: var(--lichen);
 }
+footer a.credit { color: inherit; }
 nav { text-align: center; margin-top: 18px; font: 400 15px ui-sans-serif, -apple-system, system-ui, sans-serif; }
 nav a { margin: 0 10px; }
 a.open {
