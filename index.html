@@ -4,7 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6809207745">
-<title>Cairn — Support</title>
+<title>Cairn: Place Notes for iPhone and iPad</title>
+<meta name="description" content="Leave a note at a place and it finds you when you arrive. Shopping lists at the shop door, shared with a friend if you like.">
+<link rel="canonical" href="https://cairnpath.dev/">
+<meta property="og:title" content="Cairn: Place Notes">
+<meta property="og:description" content="Leave a note at a place and it finds you when you arrive.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cairn">
+<meta property="og:url" content="https://cairnpath.dev/">
+<meta property="og:image" content="https://cairnpath.dev/cairn-icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Cairn's icon, a stack of stones">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="cairn-icon.png">
+<link rel="apple-touch-icon" href="cairn-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,10 +26,22 @@
   <header>
     <h1>Cairn</h1>
     <div class="eyebrow">Place notes for iPhone</div>
-    <nav><a href="index.html">Support</a> · <a href="privacy.html">Privacy</a></nav>
+    <nav><a href="#support">Support</a> · <a href="privacy.html">Privacy</a></nav>
   </header>
 
-  <p class="lede">A note attached to a place, which surfaces itself when you arrive.</p>
+  <p class="lede">Leave a note at a place and it finds you when you arrive.</p>
+  <p>Write the shopping list once. It reaches you at the shop door, not at nine
+     in the morning, when you can do nothing about it.</p>
+  <p class="get"><a class="open" href="https://apps.apple.com/app/id6809207745">Get Cairn on the App Store</a></p>
+
+  <div class="screens">
+    <figure><img src="screen-arrive.jpg" width="560" height="1216" alt="Cairn's home screen: stacks of stones around you, and a shopping list marked You are here">
+      <figcaption>It surfaces itself when you arrive</figcaption></figure>
+    <figure><img src="screen-share.jpg" width="560" height="1216" alt="The Share cairns screen, sending three cairns to Robin">
+      <figcaption>Send a cairn to someone you’d tell</figcaption></figure>
+    <figure><img src="screen-path.jpg" width="560" height="1216" alt="Your path: the places visited, day by day, and how long each visit lasted">
+      <figcaption>Where you’ve been, and for how long</figcaption></figure>
+  </div>
 
   <div class="def">
     <strong>cairn</strong> <em>ˈkɛːn, noun</em><br>
@@ -23,21 +49,41 @@
     for whoever passes next. Yours are left for you.
   </div>
 
+  <h2>What you can do</h2>
+  <h3>Choose when it speaks</h3>
+  <p>As you arrive, as you leave, or when you are nearby. Once, or every visit.</p>
+  <h3>Tick it off together</h3>
+  <p>Share a cairn’s list with one other person and either of you can tick, add
+     and remove. In a shop with no signal, your two iPhones can keep it in step
+     by Bluetooth.</p>
+  <h3>Tick from the Lock Screen</h3>
+  <p>Open Cairn at a place and a card stays on the Lock Screen while you are
+     there, with two lines of your list to tick.</p>
+  <h3>Keep photos with it</h3>
+  <p>Up to ten with each cairn: the shelf, the label, the door you need.</p>
+  <h3>Ask about your places</h3>
+  <p>“When did I last go to the gym?” Where Apple Intelligence is on, the answer
+     comes from Apple’s model on your iPhone, and nothing is sent.</p>
+  <h3>Let someone see when you’re there</h3>
+  <p>Cairn is free, and so is everything above. Cairn+ is a subscription that
+     lets people you choose see when you are at a cairn you shared with them, and
+     for how long, never where you are on the way. The first month is free for
+     new subscribers.</p>
+
   <h2>How to read a cairn</h2>
   <h3>One stone for every thing to do</h3>
-  <p>Start a line with <code>- </code> and it becomes a stone you can tick off.
-     A note with four things to do is a cairn of four stones.</p>
+  <p>With Tick-off list on, every line of a note is a stone you can tick off. A
+     note with four things to do is a cairn of four stones.</p>
   <h3>A ticked item is a hollow stone</h3>
-  <p>You took it with you.</p>
+  <p>Solid stones are still to do.</p>
   <h3>An empty cairn stays quiet</h3>
   <p>When every stone is hollow there is nothing left to say, so the note will
      not interrupt you. Untick something to wake it.</p>
   <h3>Warm means near</h3>
   <p>Stones brighten as you approach, and glow when you have arrived.</p>
 
-  <h2>My note did not fire</h2>
-  <p>Cairn tells you why. Nothing is hidden. In order of how often it turns out
-     to be the cause:</p>
+  <h2 id="support">My note did not reach me</h2>
+  <p>Check these, in this order:</p>
   <ul>
     <li><strong>Location access is not set to “Always”.</strong> Cairn can only
         notice that you have arrived while it is closed if iOS lets it. Settings
@@ -47,13 +93,12 @@
     <li><strong>You dismissed it this visit.</strong> “All done here” and
         “Remind me next visit” both stay quiet until you have actually left the place —
         a timer cannot know whether you are still in the shop.</li>
-    <li><strong>It is inside its cooldown.</strong> Ninety minutes by default,
-        adjustable per note, so it does not nag while you wander near the edge.</li>
-    <li><strong>The radius is too small.</strong> Below about 100 metres the
-        phone’s own position error is larger than the region. 150 m is the
-        default for a reason.</li>
-    <li><strong>Quiet hours.</strong></li>
-    <li><strong>You set it to fire once</strong> and it already has, so it
+    <li><strong>It spoke a short while ago.</strong> Each note has a “Don’t repeat
+        for” time, ninety minutes unless you change it, so it does not nag while you wander near the edge.</li>
+    <li><strong>The radius is too small.</strong> A new note starts at 150 m. If
+        yours is at 100 m, open Edit and make it wider: a phone’s own sense of
+        where it is can be out by nearly that much.</li>
+    <li><strong>You set it to speak once</strong> and it already has, so it
         archived itself.</li>
   </ul>
   <p>Arrival is not instant. iOS deliberately waits before confirming you have
@@ -71,7 +116,7 @@
   <p>If you would rather raise it in the open, you can
      <a href="https://github.com/ptgh/cairn/issues">open an issue</a> instead.</p>
 
-  <footer>Cairn is made in London. Last updated 6 September 2026.<br>
+  <footer>Cairn is made in London. Last updated 27 December 2026.<br>
     Designed and built by <a class="credit" href="https://www.pixelprismdesign.com/work/cairn">Pixel Prism Design</a></footer>
 </div>
 </body>

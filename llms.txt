@@ -7,9 +7,11 @@ Cairn is for anyone who remembers things in the wrong place: the shopping list t
 ## What it does
 
 - A note at a place: pick it from Apple Maps or drop a pin, set a radius (150 m by default), and choose when it surfaces.
-- One stone for every thing to do: start a line with "-" and it becomes a stone you can tick off. When every stone is hollow, the note stays quiet.
+- One stone for every thing to do: with Tick-off list on, every line is a stone you can tick off. When every stone is hollow, the note stays quiet.
 - Leave one for a friend: share cairns by link. With Cairn+, you can also let someone you choose see when you are at those places.
-- Photos, Siri ("Add to a Cairn"), and a share extension for adding from other apps.
+- Tick it off together: keep one list with one other person, in step by Bluetooth where there is no signal.
+- Tick two lines of the list from the Lock Screen while you are at the place.
+- Up to ten photos with a cairn, Siri ("Add to a Cairn"), and a share extension for adding from other apps.
 
 ## Privacy
 
